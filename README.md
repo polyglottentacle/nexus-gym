@@ -1,7 +1,8 @@
 # Nexus Gym · beta
 
 Free beta of a workout and nutrition diary, in English, Italian and Spanish.
-No account: your data stays on your device.
+No account: your workouts, meals and weight stay on your device.
+We only count anonymous daily totals; you can turn that off in the Privacy page.
 
 https://polyglottentacle.github.io/nexus-gym/
 
