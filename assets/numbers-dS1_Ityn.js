@@ -1,0 +1,1 @@
+function e(e){let t=e.trim().replace(`,`,`.`);return/^(\d+\.?\d*|\.\d+)$/.test(t)?Math.round(Number(t)*100)/100:NaN}function t(e,t=!1){if(t)return e.split(/[.,]/)[0].replace(/\D/g,``);let[n,...r]=e.replace(/[^\d.,]/g,``).split(/(?=[.,])/);return n+(r.length?r[0][0]+r.join(``).replace(/\D/g,``):``)}var n=e=>e>=35&&e<=300;export{n,e as r,t};
