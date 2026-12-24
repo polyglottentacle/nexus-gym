@@ -1,0 +1,1 @@
+import{v as e}from"./index-9-i8sHe4.js";var t=e();function n({className:e=``,children:n}){return(0,t.jsx)(`section`,{className:`glass-card ${e}`,children:n})}export{n as t};
