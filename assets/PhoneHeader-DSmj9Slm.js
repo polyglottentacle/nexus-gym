@@ -1,0 +1,1 @@
+import{P as e,v as t}from"./index-BKwQDxFY.js";var n=t();function r({title:t,subtitle:r}){return(0,n.jsxs)(`header`,{className:`screen-header`,children:[(0,n.jsxs)(`div`,{children:[(0,n.jsx)(`p`,{children:r}),(0,n.jsx)(`h1`,{children:t})]}),(0,n.jsx)(`div`,{className:`avatar-orb`,children:(0,n.jsx)(e,{size:22})})]})}export{r as t};
