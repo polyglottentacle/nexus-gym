@@ -1,0 +1,1 @@
+import{S as e}from"./index-Bp5k8Vbm.js";var t=e();function n({className:e=``,children:n}){return(0,t.jsx)(`section`,{className:`glass-card ${e}`,children:n})}export{n as t};

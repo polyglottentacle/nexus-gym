@@ -1,1 +1,0 @@
-import{v as e,x as t}from"./index-B4u9H-cd.js";var n=e();function r({title:e,subtitle:r}){return(0,n.jsxs)(`header`,{className:`screen-header`,children:[(0,n.jsxs)(`div`,{children:[(0,n.jsx)(`p`,{children:r}),(0,n.jsx)(`h1`,{children:e})]}),(0,n.jsx)(`div`,{className:`avatar-orb`,children:(0,n.jsx)(t,{size:22})})]})}export{r as t};

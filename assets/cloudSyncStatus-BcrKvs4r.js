@@ -1,0 +1,1 @@
+import{F as e,M as t}from"./supabase-Ci84zKME.js";var n=e(t(),1),r={phase:`unconfigured`,lastSyncedAt:null,error:null},i=new Set;function a(){return r}function o(e){r={...r,...e},i.forEach(e=>e())}function s(e){return i.add(e),()=>i.delete(e)}function c(){return(0,n.useSyncExternalStore)(s,a,a)}export{c as n,o as t};
